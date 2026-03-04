@@ -1,0 +1,45 @@
+﻿@using crs.Model.Entities
+@model College
+
+<form id="collegeQueryForm">
+    <div class="row g-3">
+        <div class="col-12">
+            <input type="text" name="Name" class="form-control" placeholder="Name*" required />
+        </div>
+
+        <div class="col-md-6">
+            <input type="email" name="Email" class="form-control" placeholder="Email Address*" required />
+        </div>
+
+        <div class="col-md-6">
+            <input type="tel" name="Phone" class="form-control" placeholder="Phone Number" />
+        </div>
+
+        <div class="col-12">
+            <select name="CourseId" class="form-select" required>
+                <option disabled selected>Program of Interest*</option>
+                @foreach (var dept in Model.Departments)
+                {
+                    <optgroup label="@dept.Name">
+                        @foreach (var course in dept.Course)
+                        {
+                            <option value="@course.Id">@course.Name</option>
+                        }
+                    </optgroup>
+                }
+            </select>
+        </div>
+
+        <div class="col-12">
+            <textarea name="Message" class="form-control" rows="4"
+                      placeholder="Questions or Comments"></textarea>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-request">
+                Request Information
+            </button>
+        </div>
+    </div>
+</form>
+

@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>CRS |  @ViewData["Title"]</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link href="~/assets/css/style.min.css" rel="stylesheet" />
+  @*   <style type="text/css">
+        .st0 {
+            fill-rule: evenodd;
+            clip-rule: evenodd;
+            fill: #7F1416;
+        }
+
+        .st1 {
+            fill: #281C17;
+        }
+
+    </style> *@
+
+</head>
+<body >
+    <div id="main-wrapper">
+        <div class="auth-wrapper d-flex no-block justify-content-center align-items-center">
+            <div class="auth-box">
+                <div class="bg-soft">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="text-white p-4 pb-2">
+                                @* <img src="~/assets/images/white-logo.png" class="logo-signup" style="max-width: 150px;"> *@
+                                CRS
+                            </div>
+
+                        </div>
+                        <div class="col-5 text-white  align-self-end text-right">
+                            @* <img src="~/assets/images/login-bg.svg" alt="" class="img-fluid login-bg" style="max-height: 80px; float: right;"> *@
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white  p-4">
+                    @RenderBody()
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <partial name="_ValidationScriptsPartial" />
+
+    <script src="~/assets/js/jquery.min.js"></script> <!-- Bootstrap tether Core JavaScript -->
+	<script src="~/assets/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#main-wrapper").show();
+         });
+
+    </script>
+</body>
+</html>

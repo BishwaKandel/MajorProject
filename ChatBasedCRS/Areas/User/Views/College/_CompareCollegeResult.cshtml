@@ -1,0 +1,140 @@
+﻿@using crs.Model.DTO
+@model List<CollegeComparisonDTO>
+
+<div class="card mt-4">
+    <div class="card-body">
+
+        <h4 class="mb-3">College Summary Comparison</h4>
+
+        <table class="table table-bordered text-center">
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    @foreach (var college in Model)
+                    {
+                        <th>@college.CollegeName</th>
+                    }
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Departments</td>
+                    @foreach (var c in Model)
+                    {
+                        <td>@c.TotalDepartments</td>
+                    }
+                </tr>
+                <tr>
+                    <td>Total Courses</td>
+                    @foreach (var c in Model)
+                    {
+                        <td>@c.TotalCourses</td>
+                    }
+                </tr>
+                <tr>
+                    <td>Avg Pass %</td>
+                    @foreach (var c in Model)
+                    {
+                        <td>@c.AvgPassPercentage</td>
+                    }
+                </tr>
+                <tr>
+                    <td>Avg Cutoff Rank</td>
+                    @foreach (var c in Model)
+                    {
+                        <td>@c.AvgCutoffRank</td>
+                    }
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+</div>
+
+<div class="card mt-4">
+    <div class="card-body">
+        <h3>Comparison Graphs</h3>
+
+        <!-- Bar Chart for Avg Pass Percentage -->
+        <canvas id="passPercentageChart" width="400" height="200"></canvas>
+
+        <!-- Bar Chart for Avg Cutoff Rank -->
+        <canvas id="cutoffRankChart" width="400" height="200" class="mt-4"></canvas>
+
+        <!-- Bar Chart for Fees -->
+        <canvas id="feesComparisonChart" width="400" height="200" class="mt-4"></canvas>
+
+    </div>
+</div>
+
+    <script>
+        $(document).ready(function() {
+            var colleges = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model));
+
+            var labels = colleges.map(c => c.CollegeName);
+
+            // === Avg Pass Percentage Chart ===
+            var passData = colleges.map(c => c.AvgPassPercentage);
+            var ctxPass = document.getElementById('passPercentageChart').getContext('2d');
+            new Chart(ctxPass, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Average Pass Percentage',
+                        data: passData,
+                        backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                        borderColor: 'rgba(54, 162, 235, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    scales: { y: { beginAtZero: true, max: 100 } },
+                    plugins: { legend: { display: false }, title: { display: true, text: 'Avg Pass Percentage (%)' } }
+                }
+            });
+
+            // === Avg Cutoff Rank Chart ===
+            var cutoffData = colleges.map(c => c.AvgCutoffRank);
+            var ctxCutoff = document.getElementById('cutoffRankChart').getContext('2d');
+            new Chart(ctxCutoff, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Average Cutoff Rank',
+                        data: cutoffData,
+                        backgroundColor: 'rgba(255, 99, 132, 0.6)',
+                        borderColor: 'rgba(255, 99, 132, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    scales: { y: { beginAtZero: true } },
+                    plugins: { legend: { display: false }, title: { display: true, text: 'Avg Cutoff Rank' } }
+                }
+            });
+
+            // === Average Fees Chart ===
+                var feeData = colleges.map(c => c.AvgFee);
+
+            var ctxFee = document.getElementById('feesComparisonChart').getContext('2d');
+            new Chart(ctxFee, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Average Fee (NRs)',
+                        data: feeData,
+                        backgroundColor: labels.map((_, i) => `hsl(${i * 60 % 360}, 70%, 50%)`)
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false }, title: { display: true, text: 'Average Fees per College' } },
+                    scales: { y: { beginAtZero: true, ticks: { callback: function(value){ return 'NRs' + value.toLocaleString(); } } } }
+                }
+            });
+        });
+    </script>
+

@@ -1,0 +1,478 @@
+﻿@using crs.Model.Entities
+@model College
+
+@{
+    ViewData["Title"] = "College";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@{
+    var lat = Model.Latitude;
+    var lng = Model.Longitude;
+}
+
+@section Styles{
+    <style>
+        .campus-facilities .facility-fees-card {
+            background-color: var(--surface-color);
+            padding: 2rem;
+            border-radius: 10px;
+            height: 100%;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+        }
+
+            .campus-facilities .facility-fees-card .tuition-table {
+                margin-bottom: 1.5rem;
+            }
+
+        .campus-facus-facilities .facility-fees-card .tuition-table .table {
+            margin-bottom: 0;
+        }
+
+        .campus-facilities .facility-fees-card .tuition-table .table th {
+            background-color: color-mix(in srgb, var(--heading-color), transparent 80%);
+            color: var(--heading-color);
+            font-weight: 600;
+            border-bottom: none;
+        }
+
+        .campus-facilities .facility-fees-card .tuition-table .table td {
+            vertical-align: middle;
+            color: var(--default-color);
+            background-color: var(--surface-color);
+        }
+
+        .campus-facilities .facility-fees-card .financial-aid {
+            background-color: color-mix(in srgb, var(--accent-color), transparent 85%);
+            padding: 1.2rem;
+            border-radius: 8px;
+        }
+
+            .campus-facilities .facility-fees-card .financial-aid h4 {
+                font-size: 1.1rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .campus-facilities .facility-fees-card .financial-aid p {
+                margin-bottom: 1rem;
+                font-size: 0.95rem;
+            }
+        .campus-facilities .facility-fees-card .card-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .campus-facilities .facility-fees-card .card-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--heading-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .campus-facilities .facility-fees-card .card-subtitle {
+            font-size: 0.95rem;
+            color: var(--default-color);
+        }
+
+        .campus-facilities .facility-fees-card .card-body {
+            padding: 0;
+        }
+
+        .campus-facilities .contact-card .card-body {
+            padding: 0;
+        }
+
+        .campus-facilities .contact-card .form-control,
+        .campus-facilities .contact-card .form-select {
+            border-radius: 6px;
+        }
+
+        .campus-facilities .contact-card .btn-request {
+            background-color: var(--accent-color);
+            color: var(--contrast-color);
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+
+
+    </style>
+}
+
+<section id="campus-facilities" class="campus-facilities section">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Hero Introduction Row -->
+        <div class="hero-intro">
+            <div class="row g-0 align-items-center">
+                <div class="col-lg-8" data-aos="fade-right" data-aos-delay="200">
+                    <div class="content-wrapper">
+                        <div class="badge-highlight">Engineering</div>
+                        <h1>
+                            Discover @Model.Name.ToLower().Split(' ').Select(word => word.Length > 0 ? char.ToUpper(word[0]) + word.Substring(1) : "").Aggregate((a, b) => a + " " + b)
+                        </h1>
+                        <p class="lead-text">@Model.Description</p>
+                        <div class="feature-highlights">
+                            <div class="highlight-item">
+                                <i class="fa fa-building"></i>
+
+                                <div>
+                                    <span class="number">@Model.Departments.Count</span>
+                                    <span class="label">Departments</span>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa fa-book"></i>
+                                <div>
+                                    <span class="number">@Model.Departments.Count</span>
+                                    <span class="label">Courses</span>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa fa-users"></i>
+                                <div>
+                                    <span class="number">25k+</span>
+                                    <span class="label">Students</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+                    <div class="hero-visual">
+                        <div class="image-stack">
+                            <img src="@Model.LogoFile" alt="Campus View" class="img-fluid primary-img">
+                            @* <div class="floating-card">
+                                <i class="bi bi-mortarboard"></i>
+                                <span>Academic Excellence</span>
+                            </div> *@
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Facilities Categories Grid -->
+        <div class="facilities-grid" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="category-card academic" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card-header">
+                    <div class="icon-wrapper">
+                        <i class="fa fa-book"></i>
+                    </div>
+                    <h3>Academic Facilities</h3>
+                </div>
+                <div class="card-content">
+                    <div class="facility-image">
+                        <img src="@Model.LogoFile" alt="Academic Building" class="img-fluid">
+                    </div>
+                    <div class="facility-list">
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Advanced Research Labs</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Smart Classrooms</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Digital Library</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Study Lounges</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-card sports" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card-header">
+                    <div class="icon-wrapper">
+                        <i class="fa fa-trophy"></i>
+                    </div>
+                    <h3>Sports Complex</h3>
+                </div>
+                <div class="card-content">
+                    <div class="facility-image">
+                        <img src="@Model.LogoFile" alt="Sports Complex" class="img-fluid">
+                    </div>
+                    <div class="facility-list">
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Olympic Pool</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Gymnasium</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Tennis Courts</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Fitness Center</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-card residence" data-aos="zoom-in" data-aos-delay="300">
+                <div class="card-header">
+                    <div class="icon-wrapper">
+                        <i class="fa fa-house"></i>
+                    </div>
+                    <h3>Living Spaces</h3>
+                </div>
+                <div class="card-content">
+                    <div class="facility-image">
+                        <img src="@Model.LogoFile" alt="Student Housing" class="img-fluid">
+                    </div>
+                    <div class="facility-list">
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Modern Dormitories</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Common Areas</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Dining Halls</span>
+                        </div>
+                        <div class="facility-item">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Recreation Rooms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="campus-fees mt-5 mb-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="facility-fees-card">
+
+                        <!-- Card Header -->
+                        <div class="card-header">
+                            <h2 class="card-title">Tuition & Fees</h2>
+                            <p class="card-subtitle">
+                                Estimated academic fees for programs offered at @Model.Name
+                            </p>
+                        </div>
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            <div class="tuition-table">
+                                <table class="table table-borderless">
+                                    <thead>
+                                        <tr>
+                                            <th>Program</th>
+                                            <th>Total Fees</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach(var i in Model.Departments)
+                                        {
+                                            foreach(var course in i.Course)
+                                            {
+                                                <tr>
+                                                    <td>@course.Name</td>
+                                                    <td>NPR @course.Fee</td>
+                                                </tr>
+                                            }
+                                        }
+
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="financial-aid mt-3">
+                                <h4>Scholarships</h4>
+                                <p>
+                                    Merit-based and quota-based scholarships are provided as per IOE regulations.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right side form stays unchanged -->
+                <div class="col-lg-6">
+                    <div class="facility-fees-card contact-card">
+
+                        <!-- Card Header -->
+                        <div class="card-header">
+                            <h2 class="card-title">Request Information</h2>
+                            <p class="card-subtitle">
+                                Get detailed information about programs, admission, and fees
+                            </p>
+                        </div>
+
+                        <!-- Card Body -->
+                        <div class="card-body">
+                            @await Html.PartialAsync("_CollegeQueryForm", Model)
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- Campus Academic Information  -->
+        <div class="highlights-carousel" data-aos="fade-up" data-aos-delay="200">
+            <div class="section-header">
+                <h2>Academic Information</h2>
+                <p>The departments and Courses offered by @Model.Name.ToLower().Split(' ').Select(word => word.Length > 0 ? char.ToUpper(word[0]) + word.Substring(1) : "").Aggregate((a, b) => a + " " + b) are </p>
+            </div>
+
+            <div class="facilities-grid" data-aos="fade-up" data-aos-delay="200">
+                @foreach(var i in Model.Departments)
+                {
+                    <div class="category-card academic" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card-header">
+                            <div class="icon-wrapper">
+                                <i class="fa fa-book"></i>
+                            </div>
+                            <h3>@i.Name</h3>
+                        </div>
+                        <div class="card-content">
+                            @* <div class="facility-image">
+                                <img src="@Model.LogoFile" alt="Academic Building" class="img-fluid">
+                            </div> *@
+                            <div class="facility-list">
+                                @foreach (var course in i.Course)
+                                {
+                                    <div class="facility-item">
+                                        <i class="fa fa-check-circle"></i>
+                                        <span>@course.Name</span>
+                                    </div>   
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+
+            </div>
+
+        </div>
+
+        <!-- Tuition & Fees -->
+
+
+        <!-- Campus Map Integration -->
+        <div class="map-integration" data-aos="fade-up" data-aos-delay="100">
+            <div class="row">
+                <div class="col-lg-4" data-aos="fade-right" data-aos-delay="200">
+                    <div class="map-sidebar">
+                        <h3>
+                            Navigate @Model.Name.ToLower().Split(' ').Select(word => word.Length > 0 ? char.ToUpper(word[0]) + word.Substring(1) : "").Aggregate((a, b) => a + " " + b)
+                        </h3>
+                        <p>Explore our comprehensive campus map to find buildings, parking areas, and important facilities.</p>
+
+                         <div class="location-categories">
+                            <div class="category-filter active" data-category="all">
+                                <i class="fa fa-address-book me-2"></i>
+                                <span>Contact Information</span>
+                            </div>
+                            <div class="category-filter" data-category="academic">
+                                <i class="fa fa-phone"></i>
+                                <span>Number - @Model.ContactNumber</span>
+                            </div>
+                            <div class="category-filter" data-category="dining">
+                                <i class="fa fa-envelope"></i>
+                                <span>Email - @Model.Email</span>
+                            </div>
+                            @* <div class="category-filter" data-category="parking">
+                                <i class="bi bi-car-front"></i>
+                                <span>Parking</span>
+                            </div>
+                            <div class="category-filter" data-category="recreation">
+                                <i class="bi bi-activity"></i>
+                                <span>Recreation</span>
+                            </div> *@
+                        </div>
+
+                        @* <div class="map-actions">
+                            <a href="#" class="action-link">
+                                <i class="bi bi-download"></i>
+                                Download Campus Map
+                            </a>
+                            <a href="#" class="action-link">
+                                <i class="bi bi-phone"></i>
+                                Campus Shuttle Info
+                            </a>
+                            <a href="#" class="action-link">
+                                <i class="bi bi-car-front"></i>
+                                Parking Information
+                            </a>
+                        </div>  *@
+                    </div>
+                </div>
+                <div class="col-lg-8" data-aos="fade-left" data-aos-delay="300">
+                    <div class="map-embed">
+                        <div class="ratio ratio-4x3">
+                            <iframe width="100%"
+                                    height="300"
+                                    style="border:0;"
+                                    loading="lazy"
+                                    allowfullscreen
+                                    src="https://www.google.com/maps?q=@lat,@lng&hl=en&z=15&output=embed">
+                            </iframe>
+                        </div>
+                        @* <div class="map-overlay-info">
+                            <div class="info-card">
+                                <h5>Main Campus</h5>
+                                <p>116th St &amp; Broadway, New York</p>
+                                <div class="quick-stats">
+                                    <span><i class="bi bi-geo-alt"></i> 32 Acres</span>
+                                    <span><i class="bi bi-building"></i> 17 Buildings</span>
+                                </div>
+                            </div>
+                        </div> *@
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section><!-- /Campus Facilities Section -->
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("collegeQueryForm");
+            if (!form) return;
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                const formData = new FormData(form);
+
+                $.ajax({
+                    url: '/user/college/SendQuery',
+                    type: 'POST',
+                    processData: false,  
+                    contentType: false,
+                    data: formData,
+                    success: function (response) {
+                        showMessage("Success", "Mail Sent Successfully !", "success");
+                        form.reset();
+                    },
+                    error: function () {
+                        showMessage("Error", "Mail was not sent", "error");
+                    }
+                });
+            });
+        });
+    </script>
+}

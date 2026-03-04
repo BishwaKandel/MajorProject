@@ -1,0 +1,750 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\wwwroot\\pagescripts\\nearestcollege.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:wwwroot\\pagescripts\\nearestcollege.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\controllers\\collegecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\controllers\\collegecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\helper\\distancehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\admission\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\admission\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\college\\collegeinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\college\\collegeinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\college\\_comparecollegeresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\college\\_comparecollegeresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\admission\\nearestcollege.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\admission\\nearestcollege.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\entities\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\controllers\\admissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\controllers\\admissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\migrations\\20260203103937_chatentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E13F6-206D-4245-83C0-41443C7DCCAE}|..\\crs.Application\\crs.Application.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.application\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\chatbasedcrs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:chatbasedcrs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\services\\collegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E13F6-206D-4245-83C0-41443C7DCCAE}|..\\crs.Application\\crs.Application.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.application\\interfaces\\icollegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\dto\\nearestcollegedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\wwwroot\\js\\shared.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:wwwroot\\js\\shared.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\entities\\college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\college\\comparecolleges.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\college\\comparecolleges.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\emailtemplate\\collegequeryemail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:emailtemplate\\collegequeryemail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E13F6-206D-4245-83C0-41443C7DCCAE}|..\\crs.Application\\crs.Application.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\college\\_collegequeryform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\college\\_collegequeryform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\dto\\collegequerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\wwwroot\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:wwwroot\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\wwwroot\\assets\\css\\app.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:wwwroot\\assets\\css\\app.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\dto\\collegecomparisondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\dto\\departmentcomparisondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\chatbasedcrs\\areas\\user\\views\\college\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097BE91E-9429-41DC-BE26-B0FB698566BF}|ChatBasedCRS.csproj|solutionrelative:areas\\user\\views\\college\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\common\\enumerations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\migrations\\20260106071704_nullablecreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D4C162-41C3-4D71-956D-7A2B76074782}|..\\crs.Model\\crs.Model.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.model\\commonmodels\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\migrations\\20260106070335_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAECA79-0758-466C-9EDE-5EB8519E4D7A}|..\\crs.DataAccess\\crs.DataAccess.csproj|c:\\users\\asus\\desktop\\chatbasedcrs\\crs.dataaccess\\migrations\\20260203104414_titlenullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "College.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\College.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\Entities\\College.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\College.cs",
+              "RelativeToolTip": "..\\crs.Model\\Entities\\College.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:02:44.499Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CollegeInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\CollegeInfo.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\College\\CollegeInfo.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\CollegeInfo.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\College\\CollegeInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:02:06.42Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CollegeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\CollegeController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\CollegeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\CollegeController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\CollegeController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwDMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:04:04.986Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CollegeService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\CollegeService.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Services\\CollegeService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\CollegeService.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Services\\CollegeService.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAuwMEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:44:48.383Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:34:35.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DistanceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Helper\\DistanceHelper.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Helper\\DistanceHelper.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Helper\\DistanceHelper.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Helper\\DistanceHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:31:54.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NearestCollege.js",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\Pagescripts\\NearestCollege.js",
+              "RelativeDocumentMoniker": "wwwroot\\Pagescripts\\NearestCollege.js",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\Pagescripts\\NearestCollege.js",
+              "RelativeToolTip": "wwwroot\\Pagescripts\\NearestCollege.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-03T08:55:26.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_CompareCollegeResult.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\_CompareCollegeResult.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\College\\_CompareCollegeResult.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\_CompareCollegeResult.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\College\\_CompareCollegeResult.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T07:03:18.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NearestCollege.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Admission\\NearestCollege.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Admission\\NearestCollege.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Admission\\NearestCollege.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Admission\\NearestCollege.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:54:48.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\ChatService.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Services\\ChatService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:35:42.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Chat\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Chat\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Chat\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Chat\\Index.cshtml",
+              "ViewState": "AgIAAIkAAAAAAAAAAAD4v5IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T10:37:14.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Admission\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Admission\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Admission\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Admission\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T11:11:11.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T09:38:46.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260203104414_TitleNullable.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260203104414_TitleNullable.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Migrations\\20260203104414_TitleNullable.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260203104414_TitleNullable.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Migrations\\20260203104414_TitleNullable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:44:14.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdmissionController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\AdmissionController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\AdmissionController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Controllers\\AdmissionController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\AdmissionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T11:10:30.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Chat.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\Entities\\Chat.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Chat.cs",
+              "RelativeToolTip": "..\\crs.Model\\Entities\\Chat.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:19:59.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260203103937_chatEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260203103937_chatEntity.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Migrations\\20260203103937_chatEntity.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260203103937_chatEntity.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Migrations\\20260203103937_chatEntity.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:39:37.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\IChatService.cs",
+              "RelativeDocumentMoniker": "..\\crs.Application\\Interfaces\\IChatService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\IChatService.cs",
+              "RelativeToolTip": "..\\crs.Application\\Interfaces\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:35:17.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:47:48.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T10:27:46.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:02:38.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChatBasedCRS.csproj",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\ChatBasedCRS.csproj",
+              "RelativeDocumentMoniker": "ChatBasedCRS.csproj",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\ChatBasedCRS.csproj",
+              "RelativeToolTip": "ChatBasedCRS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-03T10:27:30.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ICollegeService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\ICollegeService.cs",
+              "RelativeDocumentMoniker": "..\\crs.Application\\Interfaces\\ICollegeService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\ICollegeService.cs",
+              "RelativeToolTip": "..\\crs.Application\\Interfaces\\ICollegeService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAvwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:45:07.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NearestCollegeDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\NearestCollegeDto.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\DTO\\NearestCollegeDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\NearestCollegeDto.cs",
+              "RelativeToolTip": "..\\crs.Model\\DTO\\NearestCollegeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:30:36.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "shared.js",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\js\\shared.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\shared.js",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\js\\shared.js",
+              "RelativeToolTip": "wwwroot\\js\\shared.js",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-02T10:38:19.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\main.js",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "wwwroot\\js\\main.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-03T09:29:21.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CompareColleges.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\CompareColleges.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\College\\CompareColleges.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\CompareColleges.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\College\\CompareColleges.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T06:46:44.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CollegeQueryEmail.html",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\EmailTemplate\\CollegeQueryEmail.html",
+              "RelativeDocumentMoniker": "EmailTemplate\\CollegeQueryEmail.html",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\EmailTemplate\\CollegeQueryEmail.html",
+              "RelativeToolTip": "EmailTemplate\\CollegeQueryEmail.html",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-02-03T06:20:16.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Services\\EmailService.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Services\\EmailService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAArwGQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T05:57:29.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "..\\crs.Application\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Application\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "..\\crs.Application\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAewBEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T05:56:37.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_CollegeQueryForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\_CollegeQueryForm.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\College\\_CollegeQueryForm.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\_CollegeQueryForm.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\College\\_CollegeQueryForm.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T06:24:11.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CollegeQueryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\CollegeQueryDTO.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\DTO\\CollegeQueryDTO.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\CollegeQueryDTO.cs",
+              "RelativeToolTip": "..\\crs.Model\\DTO\\CollegeQueryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T06:24:58.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T07:02:58.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "main.css",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\css\\main.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\main.css",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\css\\main.css",
+              "RelativeToolTip": "wwwroot\\css\\main.css",
+              "ViewState": "AgIAABUOAAAAAAAAAAAMwCQOAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-02T11:42:45.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T11:12:16.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "app.min.css",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\Assets\\css\\app.min.css",
+              "RelativeDocumentMoniker": "wwwroot\\Assets\\css\\app.min.css",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\wwwroot\\Assets\\css\\app.min.css",
+              "RelativeToolTip": "wwwroot\\Assets\\css\\app.min.css",
+              "ViewState": "AgIAANUAAAAAAAAAAAAYwPIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-02T10:41:44.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Course.cs",
+              "RelativeToolTip": "..\\crs.Model\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:39:21.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CollegeComparisonDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\CollegeComparisonDTO.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\DTO\\CollegeComparisonDTO.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\CollegeComparisonDTO.cs",
+              "RelativeToolTip": "..\\crs.Model\\DTO\\CollegeComparisonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T08:41:25.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DepartmentComparisonDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\DepartmentComparisonDTO.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\DTO\\DepartmentComparisonDTO.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\DTO\\DepartmentComparisonDTO.cs",
+              "RelativeToolTip": "..\\crs.Model\\DTO\\DepartmentComparisonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T08:42:09.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Entities\\Department.cs",
+              "RelativeToolTip": "..\\crs.Model\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:30:27.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\DatabaseSeeder.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\DatabaseSeeder.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAvwDIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:41:22.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\College\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\ChatBasedCRS\\Areas\\User\\Views\\College\\Details.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\College\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T07:10:14.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20260106071704_NullableCreated.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260106071704_NullableCreated.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Migrations\\20260106071704_NullableCreated.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260106071704_NullableCreated.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Migrations\\20260106071704_NullableCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:17:04.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\CommonModels\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\CommonModels\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\CommonModels\\BaseEntity.cs",
+              "RelativeToolTip": "..\\crs.Model\\CommonModels\\BaseEntity.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAABhwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:16:25.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Enumerations.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Common\\Enumerations.cs",
+              "RelativeDocumentMoniker": "..\\crs.Model\\Common\\Enumerations.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.Model\\Common\\Enumerations.cs",
+              "RelativeToolTip": "..\\crs.Model\\Common\\Enumerations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:16:00.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260106070335_Init.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260106070335_Init.cs",
+              "RelativeDocumentMoniker": "..\\crs.DataAccess\\Migrations\\20260106070335_Init.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ChatBasedCRS\\crs.DataAccess\\Migrations\\20260106070335_Init.cs",
+              "RelativeToolTip": "..\\crs.DataAccess\\Migrations\\20260106070335_Init.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T07:03:35.887Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

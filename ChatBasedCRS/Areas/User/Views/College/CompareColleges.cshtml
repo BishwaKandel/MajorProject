@@ -1,0 +1,127 @@
+﻿@using crs.Model.Entities
+@model List<College>
+
+
+
+@{
+    ViewData["Title"] = "Compare College";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .select2-container--default .select2-selection--single .select2-selection__rendered {
+        color: #444;
+        line-height: 38px;
+    }
+
+    .select2-container .select2-selection--single {
+        box-sizing: border-box;
+        cursor: pointer;
+        display: block;
+        height: 38px;
+        user-select: none;
+        -webkit-user-select: none;
+    }
+
+    .select2-container--default .select2-selection--single .select2-selection__arrow {
+        height: 36px;
+    }
+
+    .select2-container .select2-selection--multiple {
+        min-height: 38px;
+    }
+    .select2-container .select2-search--inline .select2-search__field {
+        margin-top : 6px;
+
+    }
+</style>
+
+
+
+
+
+<section id="faculty--staff" class="faculty--staff section">
+    <!-- Section Header -->
+    <div class="container section-title" data-aos="fade-up">
+        <h2>Select and Compare Colleges</h2>
+        <p>Use this tool to select multiple colleges and compare them side-by-side based on various attributes.</p>
+    </div><!-- End Section Title -->
+
+    <!-- College Selection and Comparison Form -->
+    <div class="row mb-4">
+        <!-- Multi-select Colleges Dropdown -->
+        <div class="col-10">
+            <label for="collegeSelect" class="form-label"></label>
+            <select id="collegeSelect" name="CollegeId" class="collegeSelect form-control" multiple="multiple" style="flex: 1;">
+                <option value="">Select Colleges</option>
+                @foreach (var college in Model)
+                {
+                    <option value="@college.Id">@college.Name</option>
+                }
+            </select>
+            <small class="text-muted">Hold down "Ctrl" (or "Cmd") to select multiple colleges.</small>
+        </div>
+
+        <!-- Compare Button -->
+        <div class="col-2">
+            <button class="btn btn-primary mt-4" id="compareBtn">Compare</button>
+        </div>
+    </div>
+
+    <!-- Description for Comparison Results -->
+    <div class="row mb-4">
+        <div class="col">
+            <p class="lead">
+                After selecting the colleges, click the "Compare" button to view a side-by-side comparison of the selected institutions.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Comparison Results Section -->
+    <div id="compareResult">
+        <!-- The results of the comparison will be displayed here after the user clicks "Compare" -->
+    </div>
+
+</section>
+
+@section Scripts {
+    <script>
+           $(document).ready(function () {
+
+                $('.collegeSelect').select2({
+
+                placeholder: "Select Colleges",
+                allowClear: true,
+				allowMultiple : true,
+                width: '100%',
+            });
+		   });
+        $("#compareBtn").click(function () {
+
+            var selectedIds = $("#collegeSelect").val();
+
+            if (!selectedIds || selectedIds.length === 1 || selectedIds.length===0 ) {
+                showMessage("Error", "Please select at least two colleges to compare.", "error");
+                return;
+            }
+
+            $.ajax({
+                url: '/user/college/CompareCollegeResult',
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify(selectedIds),
+                success: function (response) {
+                    $("#compareResult").html(response);
+
+                },
+                error: function () {
+                    alert("Something went wrong");
+
+                }
+            });
+        });
+    </script>
+}
+
+

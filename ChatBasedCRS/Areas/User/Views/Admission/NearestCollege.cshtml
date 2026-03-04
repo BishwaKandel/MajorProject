@@ -1,0 +1,37 @@
+﻿@using crs.Model.Entities
+@model College
+
+@{
+    ViewData["Title"] = "Nearest College";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section id="starter-section" class="starter-section section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+        <h2>Discover Nearby Colleges</h2>
+        <p>An interactive platform that uses geolocation to display the nearest colleges based on user location for optimized search and navigation.</p>
+    </div><!-- End Section Title -->
+
+    <div class="container" data-aos="fade-up">
+        <div class="text-center mb-4">
+            <button id="btnFindNearest" class="btn btn-primary btn-lg">
+                Find Nearest Colleges
+            </button>
+
+        </div>
+
+        <div id="nearestCollegeResult" class="row g-4">
+            <!-- Dynamic results will appear here -->
+        </div>
+
+    </div>
+
+</section><!-- /Starter Section Section -->
+
+
+
+@section Scripts{
+	<script src="~/pagescripts/nearestcollege.js"></script>
+}

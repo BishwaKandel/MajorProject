@@ -1,0 +1,211 @@
+﻿@using crs.Model.Entities
+@model ChatSession
+
+@{
+    ViewData["Title"] = "Chat";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section Styles {
+    <style>
+        :root {
+            --primary: #04415f;
+            --assistant-bg: #f4f6f8;
+            --user-bg: #e1f0f7;
+        }
+
+        /* Card */
+        .chat-card {
+            max-width: 720px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 10px 35px rgba(0,0,0,.08);
+            display: flex;
+            flex-direction: column;
+            height: 75vh;
+            overflow: hidden;
+        }
+
+        /* Header */
+        .chat-header {
+            background: var(--primary);
+            color: #fff;
+            padding: 1rem 1.5rem;
+        }
+
+            .chat-header h3 {
+                margin: 0;
+                font-size: 1.1rem;
+                font-weight: 600;
+            }
+
+            .chat-header span {
+                font-size: .85rem;
+                opacity: .85;
+            }
+
+        /* Body */
+        .chat-body {
+            flex: 1;
+            padding: 1.2rem;
+            overflow-y: auto;
+            background: #fafafa;
+        }
+
+        /* Bubble Base */
+        .chat-bubble {
+            max-width: 75%;
+            padding: .7rem 1rem;
+            margin-bottom: .8rem;
+            border-radius: 14px;
+            font-size: .95rem;
+            line-height: 1.4;
+            animation: fadeIn .2s ease-in;
+        }
+
+            /* User Bubble */
+            .chat-bubble.user {
+                background: var(--user-bg);
+                color: #000;
+                margin-left: auto;
+                border-bottom-right-radius: 4px;
+            }
+
+            /* Assistant Bubble */
+            .chat-bubble.assistant {
+                background: var(--assistant-bg);
+                color: #333;
+                margin-right: auto;
+                border-bottom-left-radius: 4px;
+            }
+
+        /* Input Area */
+        .chat-input {
+            display: flex;
+            padding: .8rem;
+            border-top: 1px solid #ddd;
+            background: #fff;
+        }
+
+            .chat-input input {
+                flex: 1;
+                border: 1px solid #ccc;
+                border-radius: 30px;
+                padding: .7rem 1rem;
+                outline: none;
+                font-size: .9rem;
+            }
+
+                .chat-input input:focus {
+                    border-color: var(--primary);
+                }
+
+            /* Send Button */
+            .chat-input button {
+                background: var(--primary);
+                color: #fff;
+                border: none;
+                border-radius: 50%;
+                width: 42px;
+                height: 42px;
+                margin-left: .6rem;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+                .chat-input button:hover {
+                    background: #03324a;
+                }
+
+        /* Scrollbar */
+        .chat-body::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .chat-body::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
+        }
+
+        /* Animation */
+        @@keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(3px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+}
+
+
+<div class="chat-card">
+    <!-- Header -->
+    <div class="chat-header">
+        <h5 style="color: inherit;"><strong>AI Assistant</strong></h5>
+        <span>Ask about colleges, admission & fees</span>
+    </div>
+
+    <!-- Messages -->
+    <div id="chatMessages" class="chat-body"></div>
+
+    <!-- Input -->
+    <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Type your message..." />
+        <button id="sendBtn">
+            <i class="fa fa-paper-plane"></i>
+        </button>
+    </div>
+</div>
+
+<input type="hidden" id="sessionId" value="@Model.Id" />
+
+
+@section Scripts {
+    <script>
+        const sessionId = document.getElementById("sessionId").value;
+        const chatBox = document.getElementById("chatMessages");
+
+        function renderMessage(role, content) {
+            const div = document.createElement("div");
+            div.className = "chat-bubble " + role;
+            div.innerText = content;
+            chatBox.appendChild(div);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        // Load history
+        fetch(`/user/Chat/Messages?sessionId=${sessionId}`)
+            .then(res => res.json())
+            .then(data => {
+                data.forEach(m => renderMessage(m.role, m.content));
+            });
+
+        document.getElementById("sendBtn").onclick = () => {
+            const input = document.getElementById("messageInput");
+            if (!input.value.trim()) return;
+
+            renderMessage("user", input.value);
+
+            fetch("/user/Chat/SendMessage", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: `sessionId=${sessionId}&message=${encodeURIComponent(input.value)}`
+            })
+            .then(res => res.json())
+            .then(data => renderMessage("assistant", data.reply));
+
+            input.value = "";
+        };
+    </script>
+}
+
+
+
