@@ -1,0 +1,16 @@
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\bin\Debug\net8.0\crs.Application.deps.json
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\bin\Debug\net8.0\crs.Application.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\bin\Debug\net8.0\crs.Application.pdb
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\bin\Debug\net8.0\crs.Model.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\bin\Debug\net8.0\crs.Model.pdb
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.sourcelink.json
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Appl.1A340E75.Up2Date
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\refint\crs.Application.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\crs.Application.pdb
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Application\obj\Debug\net8.0\ref\crs.Application.dll

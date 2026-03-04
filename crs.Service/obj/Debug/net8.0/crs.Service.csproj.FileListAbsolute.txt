@@ -1,0 +1,15 @@
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\bin\Debug\net8.0\crs.Service.deps.json
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\bin\Debug\net8.0\crs.Service.runtimeconfig.json
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\bin\Debug\net8.0\crs.Service.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\bin\Debug\net8.0\crs.Service.pdb
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.sourcelink.json
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\refint\crs.Service.dll
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.pdb
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\crs.Service.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\ChatBasedCRS\crs.Service\obj\Debug\net8.0\ref\crs.Service.dll
